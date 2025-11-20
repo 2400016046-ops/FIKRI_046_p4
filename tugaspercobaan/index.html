@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Useless Facts</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f5f8fc;
+      color: #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .fact-box {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px 32px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      max-width: 400px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <h1> Random Useless Facts</h1>
+  <div class="fact-box">
+    <p id="fact">Bubble wrap was originally intended to be wallpaper.</p>
+    <button onclick="getRandomFact()">🔁 Get Another Random Fact</button>
+  </div>
+
+  <script>
+    const facts = [
+      "Bubble wrap was originally intended to be wallpaper.",
+      "Bananas are berries, but strawberries aren’t.",
+      "A group of flamingos is called a 'flamboyance'.",
+      "The inventor of the frisbee was turned into a frisbee after he died.",
+      "Honey never spoils — archaeologists have found edible honey in ancient tombs.",
+      "Octopuses have three hearts.",
+      "There are more fake flamingos in the world than real ones."
+    ];
+
+    function getRandomFact() {
+      const randomIndex = Math.floor(Math.random() * facts.length);
+      document.getElementById("fact").textContent = facts[randomIndex];
+    }
+  </script>
+</body>
+</html>
